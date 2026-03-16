@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Admin Dashboard</title>
+  <link rel="stylesheet" href="style.css"/>
+  <!-- Optional: Google Fonts (Roboto as suggested in the project) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <div class="dashboard">
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <div class="branding">
+        <h1 class="logo">📊 Dashboard</h1>
+      </div>
+
+      <nav class="nav-main">
+        <ul>
+          <li><a href="#">🏠 Home</a></li>
+          <li><a href="#">🔔 Notifications</a></li>
+          <li><a href="#">📊 Analytics</a></li>
+          <li><a href="#">💬 Messages</a></li>
+          <li><a href="#">🛒 Tasks</a></li>
+        </ul>
+      </nav>
+
+      <nav class="nav-secondary">
+        <ul>
+          <li><a href="#">⚙️ Settings</a></li>
+          <li><a href="#">👤 Profile</a></li>
+          <li><a href="#">❓ Help</a></li>
+        </ul>
+      </nav>
+    </aside>
+
+    <!-- Header -->
+    <header class="header">
+      <div class="search-area">
+        <input type="search" placeholder="Search..."/>
+      </div>
+
+      <div class="user-area">
+        <span class="notification">🔔</span>
+        <img src="https://via.placeholder.com/48" alt="User avatar" class="avatar"/>
+        <span class="username">Juan Morgan</span>
+      </div>
+
+      <div class="header-buttons">
+        <button>New Project</button>
+        <button>Upload</button>
+        <button>Share</button>
+      </div>
+    </header>
+
+    <!-- Main content -->
+    <main class="main-content">
+
+      <h2 class="section-title">Your Projects</h2>
+
+      <div class="projects-grid">
+        <!-- Example project cards -->
+        <div class="card">
+          <h3>Super Cool Project</h3>
+          <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore.</p>
+        </div>
+        <div class="card">
+          <h3>Less Cool Project</h3>
+          <p>At vero eos et accusamus et iusto odio dignissimos ducimus qui blanditiis praesentium.</p>
+        </div>
+        <div class="card">
+          <h3>Impossible App</h3>
+          <p>Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit.</p>
+        </div>
+        <div class="card">
+          <h3>Easy Money</h3>
+          <p>Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo.</p>
+        </div>
+        <div class="card">
+          <h3>Marketing Site</h3>
+          <p>Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla.</p>
+        </div>
+        <div class="card">
+          <h3>Internal Tool</h3>
+          <p>Curabitur pretium tincidunt lacus. Nulla gravida orci a odio.</p>
+        </div>
+      </div>
+
+      <aside class="sidebar-right">
+        <div class="announcements">
+          <h3>Announcements</h3>
+          <div class="announce-item">
+            <h4>Site Maintenance</h4>
+            <p>We'll be performing maintenance at midnight tonight.</p>
+          </div>
+          <div class="announce-item">
+            <h4>Community Share Day</h4>
+            <p>Don't miss our community event this Friday!</p>
+          </div>
+        </div>
+
+        <div class="trending">
+          <h3>Trending</h3>
+          <div class="trend-item">@username1 – World Peace</div>
+          <div class="trend-item">@morgan_dev – Moon landing</div>
+          <div class="trend-item">@cat – Eating tuna</div>
+          <div class="trend-item">@grok – AI takeover jokes</div>
+        </div>
+      </aside>
+
+    </main>
+
+  </div>
+
+</body>
+</html>
